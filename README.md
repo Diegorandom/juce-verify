@@ -1,3 +1,5 @@
+**Español** · [English](README.en.md)
+
 # juce-verify
 
 **Mide lo que un plugin de JUCE afirma que se oye.** No empaqueta nada y no necesita el Projucer: construye con CMake y ejecuta el procesamiento de audio de verdad, a través de clases `juce::AudioProcessor` reales, para responder con cifras a preguntas que normalmente se responden de memoria.
